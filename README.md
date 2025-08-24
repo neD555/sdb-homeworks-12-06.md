@@ -34,3 +34,15 @@ Master–master — оба сервера могут и читать, и пис�
 Приложите скриншоты конфигурации, выполнения работы: состояния и режимы работы серверов.
 
 ### Решение.
+
+### <img width="509" height="231" alt="Задание 1" src="https://github.com/user-attachments/assets/e04aec2f-15cf-4421-bba7-b119ecca172e" />
+
+
+### <img width="504" height="252" alt="Задание 2" src="https://github.com/user-attachments/assets/78c0caad-6eaa-4064-b3c3-5cf9717be249" />
+
+
+### <img width="1025" height="322" alt="Задание 3" src="https://github.com/user-attachments/assets/f016bbe7-0ecb-458b-a8dd-720e7bdbf475" />
+
+
+
+
